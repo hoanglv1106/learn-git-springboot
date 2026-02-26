@@ -1,21 +1,51 @@
-# Maven
+# ==================== MAVEN ====================
 target/
+.mvn/wrapper/maven-wrapper.jar
+pom.xml.tag
+pom.xml.releaseBackup
 
-# Logs
+# ==================== LOGS ====================
 *.log
+logs/
 
-# IDE
+# ==================== IDE - IntelliJ IDEA ====================
 .idea/
-.vscode/
 *.iml
-.project
-.settings
+*.iws
+*.ipr
 
-# OS
+# ==================== IDE - Eclipse / STS ====================
+.apt_generated
+.classpath
+.factory
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+# ==================== IDE - VSCode ====================
+.vscode/
+
+# ==================== OS ====================
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Env
+# ==================== JAVA COMPILED ====================
+*.class
+*.jar
+*.war
+*.ear
+
+# ==================== SENSITIVE CONFIG ====================
 .env
-application-local.properties
-application-dev.properties
+.env.*
+application.properties
+application-*.properties
+# file mẫu
+!application.properties.example
+!application-*.properties.example
+
+# ==================== JVM CRASH LOGS ====================
+hs_err_pid*
+replay_pid*
