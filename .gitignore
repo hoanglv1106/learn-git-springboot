@@ -1,0 +1,21 @@
+# Maven
+target/
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.project
+.settings
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+application-local.properties
+application-dev.properties
